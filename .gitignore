@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+/data/
+/output/
+*.sqlite*
+*.db
+*.csv
+*.mp4
+*.avi
+!samples/demo.avi
+.idea/
+.vscode/
+.DS_Store
